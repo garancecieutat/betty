@@ -163,11 +163,13 @@ img {
   top: 100%;
   left: 50%;
   transform: translateX(-50%);
-  min-width: 155px;
+  min-width: 100%;
+  width: max-content;
+  max-width: 90vw;
   background-color: #cca300;
   list-style: none;
   border-radius: 16px 16px 32px 32px;
-  padding: 8px 10px 16px 10px;
+  padding: 8px 14px 16px 14px;
   z-index: 1100;
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
   text-align: center;
@@ -287,8 +289,8 @@ img {
 }
 
 .banniere-titre-metier {
-  font-family: 'tangerine', cursive, sans-serif;
-  font-size: clamp(1.35rem, 4vw, 4rem);
+  font-family: 'poppins', cursive, sans-serif;
+  font-size: clamp(1.35rem, 4vw, 2rem);
   font-weight: normal;
   margin-bottom: clamp(0.4rem, 1.6vw, 1.6rem);
   line-height: 1;
@@ -740,5 +742,720 @@ img {
   }
   .reseaux-sociaux-footer {
     align-items: center;
+  }
+}
+
+/* =========================================
+   9. DESIGN 2 (GRILLE 2 COLONNES TARIFS)
+   ========================================= */
+.etiquette-comparaison {
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #32620e;
+  background-color: #e6d682;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 1.4rem;
+}
+
+.tarifs-v2-section {
+  background-color: #fdfaf1;
+}
+
+.tarifs-v2-entete {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 2.4rem auto;
+}
+
+.tarifs-v2-entete .titre-section-vert {
+  margin-bottom: 0.6rem;
+}
+
+.tarifs-v2-sous-titre {
+  font-family: Arial, sans-serif;
+  color: #555555;
+  font-size: clamp(0.95rem, 1.15vw, 1.08rem);
+  line-height: 1.55;
+}
+
+.tarifs-v2-grille {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1rem, 2vw, 1.5rem);
+}
+
+.tarifs-v2-carte {
+  scroll-margin-top: 120px;
+  background-color: #ffffff;
+  border: 1px solid rgba(50, 98, 14, 0.14);
+  border-radius: 20px;
+  padding: clamp(1.1rem, 2vw, 1.4rem);
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  box-shadow: 0 4px 12px rgba(50, 98, 14, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.tarifs-v2-carte:hover {
+  transform: translateY(-3px);
+  border-color: #cca300;
+  box-shadow: 0 10px 22px rgba(50, 98, 14, 0.11);
+}
+
+.tarifs-v2-medaillon {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px dashed #32620e;
+  background-color: #f3eedc;
+  flex-shrink: 0;
+}
+
+.tarifs-v2-infos {
+  flex: 1;
+  min-width: 0;
+}
+
+.tarifs-v2-haut {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 0.35rem;
+}
+
+.tarifs-v2-haut h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #367300;
+  font-size: clamp(1.15rem, 1.6vw, 1.35rem);
+  font-weight: bold;
+}
+
+.tarifs-v2-prix {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #32620e;
+  font-weight: bold;
+  font-size: clamp(1.15rem, 1.6vw, 1.35rem);
+  background-color: #f9f2d8;
+  padding: 4px 14px;
+  border-radius: 14px;
+  white-space: nowrap;
+}
+
+.tarifs-v2-desc {
+  font-family: Arial, sans-serif;
+  color: #555555;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  margin-bottom: 0.7rem;
+}
+
+.tarifs-v2-lien {
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #b58f00;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.tarifs-v2-carte:hover .tarifs-v2-lien,
+.tarifs-v3-ligne:hover .tarifs-v2-lien {
+  color: #32620e;
+  transform: translateX(3px);
+}
+
+/* Encart Frais de déplacement */
+.tarifs-v2-encart {
+  margin-top: 2.2rem;
+  background-color: #f9f2d8;
+  border: 1px solid rgba(204, 163, 0, 0.35);
+  border-left: 6px solid #cca300;
+  border-radius: 20px;
+  padding: clamp(1.4rem, 2.8vw, 2rem) clamp(1.4rem, 3vw, 2.2rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(1.2rem, 3vw, 2.5rem);
+  font-family: Arial, sans-serif;
+  color: #3a4a2e;
+  font-size: clamp(0.94rem, 1.1vw, 1.02rem);
+  line-height: 1.6;
+  box-shadow: 0 6px 18px rgba(204, 163, 0, 0.1);
+}
+
+.tarifs-v2-encart-texte {
+  flex: 1;
+}
+
+.tarifs-v2-encart-titre {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.75rem;
+}
+
+.tarifs-v2-encart-titre h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #367300;
+  font-size: clamp(1.2rem, 1.7vw, 1.4rem);
+  font-weight: normal;
+}
+
+.tarifs-v2-encart-texte p + p {
+  margin-top: 0.6rem;
+}
+
+.tarifs-v2-encart-action {
+  flex: 0 0 auto;
+}
+
+.tarifs-v2-astuce {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 10px 16px;
+  background-color: #fdfaf1;
+  border-left: 4px solid #32620e;
+  border-radius: 10px;
+  color: #367300;
+  font-weight: bold;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.tarifs-v2-cta {
+  display: block;
+  text-align: center;
+  font-size: 1.05rem;
+  padding: 13px 26px;
+  white-space: nowrap;
+}
+
+/* =========================================
+   10. DESIGN 3 (LIGNES PLEINE LARGEUR TARIFS)
+   ========================================= */
+.tarifs-v3-section {
+  border-top: 3px dashed #cca300;
+  background-color: #fcf8e8;
+}
+
+.tarifs-v3-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.tarifs-v3-ligne {
+  scroll-margin-top: 120px;
+  background-color: #ffffff;
+  border: 1px solid rgba(50, 98, 14, 0.14);
+  border-radius: 20px;
+  padding: clamp(1.1rem, 2vw, 1.45rem) clamp(1.2rem, 2.5vw, 2rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  box-shadow: 0 4px 12px rgba(50, 98, 14, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.tarifs-v3-ligne:hover {
+  transform: translateY(-3px);
+  border-color: #cca300;
+  box-shadow: 0 10px 22px rgba(50, 98, 14, 0.11);
+}
+
+.tarifs-v3-gauche {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2vw, 1.6rem);
+  flex: 1;
+  min-width: 0;
+}
+
+.tarifs-v3-texte h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #367300;
+  font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.tarifs-v3-desc {
+  font-family: Arial, sans-serif;
+  color: #555555;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.tarifs-v3-droite {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2.5vw, 2rem);
+  flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+  .tarifs-v2-encart {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .tarifs-v2-encart-action {
+    flex: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .tarifs-v2-grille {
+    grid-template-columns: 1fr;
+  }
+  .tarifs-v2-medaillon {
+    width: 72px;
+    height: 72px;
+  }
+  .tarifs-v3-ligne {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .tarifs-v3-droite {
+    width: 100%;
+    justify-content: space-between;
+    padding-top: 0.75rem;
+    border-top: 1px solid rgba(50, 98, 14, 0.1);
+  }
+}
+
+/* =========================================
+   11. PAGE PRENDRE RDV
+   ========================================= */
+.section-contact-rdv {
+  background-color: #fdfaf1;
+  padding: clamp(2.5rem, 5vw, 4rem) clamp(1.2rem, 4vw, 3rem);
+}
+
+.conteneur-contact-rdv {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  align-items: center;
+}
+
+.bloc-rdv-colonne {
+  border-left: 5px solid #cca300;
+  padding-left: clamp(1.2rem, 2.5vw, 2.2rem);
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.pilule-contact-rdv {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  background-color: #f8f7dc;
+  color: #367300;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: clamp(1rem, 1.45vw, 1.32rem);
+  padding: 12px 24px;
+  border-radius: 26px;
+  max-width: 100%;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.pilule-contact-rdv:hover {
+  background-color: #f1efd0;
+  transform: translateX(4px);
+}
+
+.pilule-telephone span {
+  font-family: 'poppins', Arial, sans-serif;
+  font-size: clamp(1.1rem, 1.6vw, 1.45rem);
+  letter-spacing: 0.5px;
+}
+
+.icone-contact-rdv {
+  width: 38px;
+  height: 38px;
+  color: #367300;
+  flex-shrink: 0;
+}
+
+.bloc-rdv-reseaux {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+}
+
+.groupe-reseaux-rdv {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 2vw, 1.8rem);
+}
+
+.icones-reseaux-empilees {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.icones-reseaux-empilees a {
+  color: #367300;
+  display: inline-flex;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.icones-reseaux-empilees a:hover {
+  color: #cca300;
+  transform: scale(1.08);
+}
+
+.pseudo-reseaux-rdv {
+  font-family: Arial, sans-serif;
+  color: #367300;
+  font-size: clamp(1.05rem, 1.45vw, 1.32rem);
+}
+
+.silhouette-chat-rdv {
+  width: clamp(90px, 10vw, 125px);
+  height: auto;
+  color: #32620e;
+  flex-shrink: 0;
+}
+
+/* Bandeau inférieur Au préalable */
+.banniere-prealable-rdv {
+  width: 100%;
+  background-color: #e6d682;
+  padding: clamp(1.8rem, 3.5vw, 2.6rem) clamp(1rem, 4vw, 2.5rem);
+}
+
+.conteneur-prealable-rdv {
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+  color: #367300;
+  font-family: Arial, sans-serif;
+  font-size: clamp(1rem, 1.4vw, 1.22rem);
+  line-height: 1.65;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.bouton-prealable-rdv {
+  display: inline-block;
+  background-color: #cca300;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.1rem, 1.5vw, 1.35rem);
+  padding: 13px 34px;
+  border-radius: 26px;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.bouton-prealable-rdv:hover {
+  background-color: #32620e;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 860px) {
+  .conteneur-contact-rdv {
+    grid-template-columns: 1fr;
+    gap: 2.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .pilule-contact-rdv {
+    padding: 10px 16px;
+    gap: 12px;
+    font-size: 0.92rem;
+  }
+  .icone-contact-rdv {
+    width: 30px;
+    height: 30px;
+  }
+  .silhouette-chat-rdv {
+    width: 78px;
+  }
+}
+
+/* =========================================
+   12. CARROUSEL DYNAMIQUE (PAGE PRENDRE RDV)
+   ========================================= */
+.section-carrousel-rdv {
+  background-color: #fdfaf1;
+  padding: 4px 0 0 0;
+  overflow: hidden;
+}
+
+.fenetre-carrousel-rdv {
+  width: 100%;
+  overflow: hidden;
+}
+
+.piste-carrousel-rdv {
+  display: flex;
+  width: max-content;
+  gap: 0;
+  animation: defilement-carrousel-rdv 40s linear infinite;
+}
+
+.fenetre-carrousel-rdv:hover .piste-carrousel-rdv {
+  animation-play-state: paused;
+}
+
+.carte-carrousel-rdv {
+  width: clamp(210px, 22vw, 290px);
+  height: clamp(210px, 22vw, 290px);
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #f3eedc;
+  flex-shrink: 0;
+}
+
+.carte-carrousel-rdv img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.carte-carrousel-rdv:hover img {
+  transform: scale(1.05);
+}
+
+@keyframes defilement-carrousel-rdv {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* =========================================
+   13. PAGE QUI SUIS-JE ?
+   ========================================= */
+.page-qui-suis-je {
+  max-width: 1180px;
+}
+
+/* Bloc 1 : Photos décalées + encadré vert central */
+.section-presentation-qsj {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.photo-qsj {
+  position: relative;
+  z-index: 2;
+  flex: 0 0 clamp(210px, 23vw, 275px);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  background-color: #f3eedc;
+}
+
+.photo-qsj img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-qsj-gauche {
+  margin-top: 95px;
+  margin-right: -28px;
+}
+
+.photo-qsj-droite {
+  margin-top: 0;
+  margin-left: -28px;
+}
+
+.encadre-central-qsj {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  margin-top: 48px;
+  min-height: 290px;
+  background-color: #547f35;
+  color: #ffffff;
+  border-radius: 22px;
+  padding: 2.2rem clamp(2.4rem, 4.5vw, 3.8rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-size: clamp(1.02rem, 1.45vw, 1.32rem);
+  line-height: 1.55;
+  box-shadow: 0 6px 18px rgba(50, 98, 14, 0.16);
+}
+
+/* Bloc 2 : Grand rectangle vert + texte justifié autour du cercle livre */
+.section-parcours-qsj {
+  position: relative;
+  margin-bottom: 145px;
+}
+
+.boite-verte-parcours {
+  position: relative;
+  background-color: #547f35;
+  color: #ffffff;
+  padding: 1.7rem clamp(1.5rem, 3vw, 2.3rem) 1.6rem clamp(1.5rem, 3vw, 2.3rem);
+  min-height: 285px;
+  font-family: Arial, sans-serif;
+  font-size: clamp(0.92rem, 1.12vw, 1.03rem);
+  line-height: 1.55;
+}
+
+.grille-texte-parcours {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.colonne-parcours-gauche,
+.colonne-parcours-droite {
+  min-height: 235px;
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* Espaceurs calibrés sur le cercle (rayon 130px + 16px de marge) */
+.espaceur-haut-gauche {
+  float: right;
+  width: 0;
+  height: 112px;
+}
+
+.espaceur-cercle-gauche {
+  float: right;
+  clear: right;
+  width: 136px;
+  height: 120px;
+  shape-outside: circle(146px at calc(100% + 10px) 146px);
+}
+
+.espaceur-haut-droite {
+  float: left;
+  width: 0;
+  height: 112px;
+}
+
+.espaceur-cercle-droite {
+  float: left;
+  clear: left;
+  width: 136px;
+  height: 120px;
+  shape-outside: circle(146px at -10px 146px);
+}
+
+/* Cercle à sa position d'origine (bottom: -130px) + livre remonté à l'intérieur */
+.medaillon-livre-parcours {
+  position: absolute;
+  bottom: -130px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background-color: #fdfaf1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 22px 28px 116px 28px;
+  z-index: 3;
+}
+
+.medaillon-livre-parcours img {
+  width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Fine ligne verte sous le grand rectangle (coupée par le bas du cercle) */
+.ligne-verte-parcours {
+  margin-top: 10px;
+  height: 3px;
+  background-color: #32620e;
+  width: 100%;
+}
+
+/* Adaptation tablette & mobile */
+@media (max-width: 820px) {
+  .section-presentation-qsj {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.4rem;
+  }
+
+  .photo-qsj {
+    flex: none;
+    width: min(300px, 85%);
+    margin: 0;
+  }
+
+  .encadre-central-qsj {
+    margin-top: 0;
+    min-height: auto;
+    padding: 1.6rem 1.4rem;
+  }
+
+  .grille-texte-parcours {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .colonne-parcours-gauche,
+  .colonne-parcours-droite {
+    min-height: auto;
+  }
+
+  .espaceur-haut-gauche,
+  .espaceur-cercle-gauche,
+  .espaceur-haut-droite,
+  .espaceur-cercle-droite {
+    display: none;
+  }
+
+  .boite-verte-parcours {
+    padding-bottom: 185px;
+  }
+
+  .medaillon-livre-parcours {
+    width: 210px;
+    height: 210px;
+    bottom: -35px;
+    padding: 20px 18px 26px 18px;
+  }
+
+  .section-parcours-qsj {
+    margin-bottom: 45px;
   }
 }

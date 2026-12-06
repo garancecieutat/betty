@@ -57,10 +57,103 @@
     </header>
 
     <main>
-        <div class="conteneur-page-interne">
-            <h1 class="titre-section-vert">Prendre rendez-vous</h1>
-            <!-- Contenu à compléter -->
-        </div>
+        <!-- CARROUSEL DYNAMIQUE TOUT EN HAUT -->
+        <section class="section-carrousel-rdv" aria-label="Galerie photos en consultation">
+            <div class="fenetre-carrousel-rdv">
+                <div class="piste-carrousel-rdv">
+                    <!-- Série 1 (5 photos) -->
+                    <div class="carte-carrousel-rdv">
+                        <img src="img/equins.png" alt="Séance d'ostéopathie équine">
+                    </div>
+                    <div class="carte-carrousel-rdv">
+                        <img src="img/canins.png" alt="Séance d'ostéopathie canine">
+                    </div>
+                    <div class="carte-carrousel-rdv">
+                        <img src="img/felins.png" alt="Séance d'ostéopathie féline">
+                    </div>
+                    <div class="carte-carrousel-rdv">
+                        <img src="img/bovins.png" alt="Séance d'ostéopathie bovine">
+                    </div>
+                    <div class="carte-carrousel-rdv">
+                        <img src="img/presentation.png" alt="Betty Debenest avec un animal">
+                    </div>
+
+                    <!-- Série 2 (duplication exacte pour une boucle infinie sans coupure) -->
+                    <div class="carte-carrousel-rdv" aria-hidden="true">
+                        <img src="img/equins.png" alt="">
+                    </div>
+                    <div class="carte-carrousel-rdv" aria-hidden="true">
+                        <img src="img/canins.png" alt="">
+                    </div>
+                    <div class="carte-carrousel-rdv" aria-hidden="true">
+                        <img src="img/felins.png" alt="">
+                    </div>
+                    <div class="carte-carrousel-rdv" aria-hidden="true">
+                        <img src="img/bovins.png" alt="">
+                    </div>
+                    <div class="carte-carrousel-rdv" aria-hidden="true">
+                        <img src="img/presentation.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COORDONNÉES & RÉSEAUX -->
+        <section class="section-contact-rdv">
+            <div class="conteneur-contact-rdv">
+                <!-- Colonne gauche : Email & Téléphone -->
+                <div class="bloc-rdv-colonne">
+                    <a href="mailto:bettyosteo@gmail.com" class="pilule-contact-rdv">
+                        <svg class="icone-contact-rdv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                        <span>bettyosteo@gmail.com</span>
+                    </a>
+
+                    <a href="tel:+33768336573" class="pilule-contact-rdv pilule-telephone">
+                        <svg class="icone-contact-rdv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M15.05 14.37a8.5 8.5 0 0 1-5.42-5.42l1.27-1.27a1 1 0 0 0 .25-1.02l-.65-1.95a1 1 0 0 0-.95-.68H8.2a1 1 0 0 0-1 1.07A9.5 9.5 0 0 0 16.93 16.8a1 1 0 0 0 1.07-1v-1.35a1 1 0 0 0-.68-.95l-1.95-.65a1 1 0 0 0-1.02.25Z"></path>
+                        </svg>
+                        <span>07 68 33 65 73</span>
+                    </a>
+                </div>
+
+                <!-- Colonne droite : Réseaux sociaux + Silhouette chat -->
+                <div class="bloc-rdv-colonne bloc-rdv-reseaux">
+                    <div class="groupe-reseaux-rdv">
+                        <div class="icones-reseaux-empilees">
+                            <a href="https://www.instagram.com/b.debenest/" target="_blank" rel="noopener" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="44" height="44">
+                                    <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.4 5.6 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.6 18.4 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 .25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor" width="44" height="44">
+                                    <path d="M12 2.04c-5.5 0-10 4.48-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.2 2.23.2v2.45h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.54-4.5-10.02-10-10.02z"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <span class="pseudo-reseaux-rdv">@bettyosteoanimaux</span>
+                    </div>
+                    <img src="img/silouhette_chat.png" alt="" class="silhouette-chat-rdv">
+                </div>
+            </div>
+        </section>
+
+        <!-- BANDEAU INFÉRIEUR : AU PRÉALABLE -->
+        <section class="banniere-prealable-rdv">
+            <div class="conteneur-prealable-rdv">
+                <p>
+                    Avant de prendre Rendez-vous, assurez vous que votre animal est apte à recevoir une séance d’ostéopathie.
+                </p>
+                <a href="consultations.html#au-prealable" class="bouton-prealable-rdv">Au préalable</a>
+                <p>
+                    Pour plus d’informations, me contacter.
+                </p>
+            </div>
+        </section>
     </main>
 
     <footer class="pied-de-page">
